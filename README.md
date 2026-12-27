@@ -18,5 +18,12 @@ Cybersecurity specialist focused on **practical defense, vulnerability analysis,
 
 ---
 
+#### Certifications & Training
+* [**CS50x: Introduction to Computer Science**](https://cs50.harvard.edu/certificates/47588af5-a6e5-48cb-b031-27fdeaa793c1) — Harvard University (2026)
+* [**CS50P: Introduction to Programming with Python**](https://cs50.harvard.edu/certificates/72d3463e-ade7-484c-baff-fa575f7064e5) — Harvard University (2026)
+* **Introduction to Cybersecurity** — Cisco Networking Academy (Dec 2026)
+
+---
+
 #### Connect
 * **Email:** masudbekabduvahobov4@gmail.com
