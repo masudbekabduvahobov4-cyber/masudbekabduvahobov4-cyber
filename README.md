@@ -13,7 +13,7 @@ Cybersecurity specialist focused on **practical defense, vulnerability analysis,
 
 #### Featured Projects *(In Progress)*
 * **[Enterprise Lab]** — Simulated corporate network with attack telemetry & detection rules.
-* **[Security Automation]** — Custom Python/Bash tooling for monitoring, parsing, and alerting.
+* [**ssh-log-sentinel**](https://github.com/masudbekabduvahobov4-cyber/ssh-log-sentinel) — Python-based SSH brute-force log analyzer and alerting tool for Linux `auth.log`.
 * **[Case Studies]** — Methodology-driven technical write-ups covering root cause and remediation.
 
 ---
