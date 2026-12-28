@@ -18,8 +18,9 @@ Cybersecurity specialist focused on **practical defense, vulnerability analysis,
 * [**ioc-extractor-cli**](https://github.com/masudbekabduvahobov4-cyber/ioc-extractor-cli) — CLI utility to extract, defang, and export IPv4s, domains, URLs, and hashes.
 * [**phishing-header-triage**](https://github.com/masudbekabduvahobov4-cyber/phishing-header-triage) — Checklist and sample analysis for SPF, DKIM, DMARC, and Received chains.
 * [**port-banner-auditor**](https://github.com/masudbekabduvahobov4-cyber/port-banner-auditor) — Python TCP port and banner auditor with JSON output for authorized lab hosts.
-* [**dns-beacon-analyzer**](https://github.com/masudbekabduvahobov4-cyber/dns-beacon-analyzer) — Repeated DNS query and long subdomain label analyzer
-* [**soc-incident-playbook**](https://github.com/masudbekabduvahobov4-cyber/soc-incident-playbook) — Structured SOC incident response playbooks, triage checklists, and evidence templates
+* [**dns-beacon-analyzer**](https://github.com/masudbekabduvahobov4-cyber/dns-beacon-analyzer) — Repeated DNS query and long subdomain label analyzer.
+* [**soc-incident-playbook**](https://github.com/masudbekabduvahobov4-cyber/soc-incident-playbook) — Structured SOC incident response playbooks, triage checklists, and evidence templates.
+* [**mini-soc-pipeline**](https://github.com/masudbekabduvahobov4-cyber/mini-soc-pipeline) — End-to-end Python SOC detection pipeline with CI verification and JSON alert export.
 
 ---
 
