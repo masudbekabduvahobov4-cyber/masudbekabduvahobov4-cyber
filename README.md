@@ -34,4 +34,4 @@ Cybersecurity specialist focused on **practical defense, vulnerability analysis,
 ---
 
 #### Connect
-* **Email:** masudbekabduvahobov4@gmail.com
+* **Email:** masudbekabduvahobov3@gmail.com
