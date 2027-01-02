@@ -32,7 +32,7 @@ Cybersecurity specialist focused on **practical defense, vulnerability analysis,
 * [**CS50P: Introduction to Programming with Python**](https://cs50.harvard.edu/certificates/72d3463e-ade7-484c-baff-fa575f7064e5) — Harvard University (2026)
 * **Introduction to Cybersecurity** — Cisco Networking Academy (Dec 2026)
 * **[Python](https://www.kaggle.com/learn/certification/masudbekabduvahobov/python)** — Kaggle (2027)
-
+* **[SQL (Advanced) - HackerRank](https://www.hackerrank.com/certificates/cbd0d5c8d36b)** — HackerRank Verified Skill Certificate (2027)
 
 ---
 
